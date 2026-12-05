@@ -48,8 +48,8 @@
       <img src="https://img.shields.io/badge/En_desarrollo_activo-6E56CF?style=flat-square" alt="En desarrollo activo" />
     </td>
     <td width="50%" valign="top" align="center">
-      <a href="https://github.com/wDEVil5/tienda-react">
-        <img src="https://github-readme-stats-wilnes.vercel.app/api/pin/?username=wDEVil5&repo=tienda-react&theme=dark&bg_color=161B22&border_color=6E56CF&title_color=6E56CF&icon_color=6E56CF&text_color=c9d1d9" alt="tienda-react" />
+      <a href="https://github.com/wDEVil5/kerveno-platform">
+        <img src="https://github-readme-stats-wilnes.vercel.app/api/pin/?username=wDEVil5&repo=kerveno-platform&theme=dark&bg_color=161B22&border_color=6E56CF&title_color=6E56CF&icon_color=6E56CF&text_color=c9d1d9" alt="Kerveno" />
       </a>
       <br />
       <img src="https://img.shields.io/badge/En_desarrollo-DD6B20?style=flat-square" alt="En desarrollo" />
