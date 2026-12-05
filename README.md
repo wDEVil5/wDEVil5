@@ -42,14 +42,14 @@
   <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/wDEVil5/Vardelab">
-        <img src="https://github-readme-stats-wilnes.vercel.app/api/pin/?username=wDEVil5&repo=Vardelab&theme=dark&bg_color=161B22&border_color=6E56CF&title_color=6E56CF&icon_color=6E56CF&text_color=c9d1d9" alt="Vardelab" />
+        <img width="100%" src="https://github-readme-stats-wilnes.vercel.app/api/pin/?username=wDEVil5&repo=Vardelab&theme=dark&bg_color=161B22&border_color=6E56CF&title_color=6E56CF&icon_color=6E56CF&text_color=c9d1d9" alt="Vardelab" />
       </a>
       <br />
       <img src="https://img.shields.io/badge/En_desarrollo_activo-6E56CF?style=flat-square" alt="En desarrollo activo" />
     </td>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/wDEVil5/kerveno-platform">
-        <img src="https://github-readme-stats-wilnes.vercel.app/api/pin/?username=wDEVil5&repo=kerveno-platform&theme=dark&bg_color=161B22&border_color=6E56CF&title_color=6E56CF&icon_color=6E56CF&text_color=c9d1d9" alt="Kerveno" />
+        <img width="100%" src="https://github-readme-stats-wilnes.vercel.app/api/pin/?username=wDEVil5&repo=kerveno-platform&theme=dark&bg_color=161B22&border_color=6E56CF&title_color=6E56CF&icon_color=6E56CF&text_color=c9d1d9" alt="Kerveno" />
       </a>
       <br />
       <img src="https://img.shields.io/badge/En_desarrollo-DD6B20?style=flat-square" alt="En desarrollo" />
@@ -58,7 +58,7 @@
   <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/wDEVil5/minimarket-landing">
-        <img src="https://github-readme-stats-wilnes.vercel.app/api/pin/?username=wDEVil5&repo=minimarket-landing&theme=dark&bg_color=161B22&border_color=6E56CF&title_color=6E56CF&icon_color=6E56CF&text_color=c9d1d9" alt="minimarket-landing" />
+        <img width="100%" src="https://github-readme-stats-wilnes.vercel.app/api/pin/?username=wDEVil5&repo=minimarket-landing&theme=dark&bg_color=161B22&border_color=6E56CF&title_color=6E56CF&icon_color=6E56CF&text_color=c9d1d9" alt="minimarket-landing" />
       </a>
       <br />
       <img src="https://img.shields.io/badge/Proyecto_de_pr%C3%A1ctica-3ECF8E?style=flat-square" alt="Proyecto de práctica" />
