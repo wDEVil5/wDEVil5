@@ -52,7 +52,7 @@
         <img width="100%" src="https://github-readme-stats-wilnes.vercel.app/api/pin/?username=wDEVil5&repo=kerveno-platform&theme=dark&bg_color=161B22&border_color=6E56CF&title_color=6E56CF&icon_color=6E56CF&text_color=c9d1d9" alt="Kerveno" />
       </a>
       <br />
-      <img src="https://img.shields.io/badge/En_desarrollo-DD6B20?style=flat-square" alt="Proyecto personal" />
+     <img src="https://img.shields.io/badge/Proyecto_personal-6E56CF?style=flat-square" alt="Proyecto personal" />
     </td>
   </tr>
   <tr>
