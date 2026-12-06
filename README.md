@@ -31,7 +31,7 @@
 ## 🛠️ Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,nextjs,react,supabase,postgres,tailwind,git,github,vscode,figma" alt="Stack" />
+  <img src="https://skillicons.dev/icons?i=js,ts,nextjs,react,supabase,postgres,tailwind,git,github,vscode,figma" alt="Stack" />
 </p>
 
 <br />
