@@ -57,18 +57,18 @@
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
-      <a href="https://github.com/wDEVil5/minimarket-landing">
-        <img width="100%" src="https://github-readme-stats-wilnes.vercel.app/api/pin/?username=wDEVil5&repo=minimarket-landing&theme=dark&bg_color=161B22&border_color=6E56CF&title_color=6E56CF&icon_color=6E56CF&text_color=c9d1d9" alt="minimarket-landing" />
-      </a>
-      <br />
-      <img src="https://img.shields.io/badge/Proyecto_de_pr%C3%A1ctica-3ECF8E?style=flat-square" alt="Proyecto de práctica" />
-    </td>
-    <td width="50%" valign="top" align="center">
       <a href="https://github.com/wDEVil5/tienda-react">
         <img width="100%" src="https://github-readme-stats-wilnes.vercel.app/api/pin/?username=wDEVil5&repo=tienda-react&theme=dark&bg_color=161B22&border_color=6E56CF&title_color=6E56CF&icon_color=6E56CF&text_color=c9d1d9" alt="Sumarket" />
       </a>
       <br />
       <img src="https://img.shields.io/badge/E--commerce_full--stack-3158C9?style=flat-square" alt="E-commerce full-stack" />
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/wDEVil5/minimarket-landing">
+        <img width="100%" src="https://github-readme-stats-wilnes.vercel.app/api/pin/?username=wDEVil5&repo=minimarket-landing&theme=dark&bg_color=161B22&border_color=6E56CF&title_color=6E56CF&icon_color=6E56CF&text_color=c9d1d9" alt="minimarket-landing" />
+      </a>
+      <br />
+      <img src="https://img.shields.io/badge/Proyecto_de_pr%C3%A1ctica-3ECF8E?style=flat-square" alt="Proyecto de práctica" />
     </td>
   </tr>
 </table>
