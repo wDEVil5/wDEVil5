@@ -1,4 +1,3 @@
-html
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=gradient&customColorList=6,11,20&text=wDEVil5&fontAlign=50&fontAlignY=38&fontSize=50&desc=Full-Stack%20Developer%20en%20formación&descAlign=50&descAlignY=58&animation=fadeIn" alt="banner" />
 
 <p align="center">
