@@ -13,7 +13,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wDEVil5/wDEVil5/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wDEVil5/wDEVil5/output/github-contribution-grid-snake.svg" />
-    <img alt="Serpiente recorriendo mi gráfico de contribuciones de GitHub" src="https://raw.githubusercontent.com/wDEVil5/wDEVil5/output/github-contribution-grid-snake.svg" />
+    <img alt="Una serpiente retro recorriendo y consumiendo mis puntos de contribución" src="https://raw.githubusercontent.com/wDEVil5/wDEVil5/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
 

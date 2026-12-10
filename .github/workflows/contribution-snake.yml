@@ -33,7 +33,7 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg?color_snake=%236E56CF&color_dots=%23ebedf0,%23e3dafd,%23c5b2fb,%239b85ff,%236e56cf
             dist/github-contribution-grid-snake-dark.svg?color_snake=%23d6caff&color_dots=%23161124,%23362658,%234b3677,%23745cba,%23b8a6ff
-      - name: Keep contribution points and add roaming mascots
+      - name: Add retro colors and slow the snake animation
         run: python .github/scripts/personalize-contribution-map.py
       - name: Publish SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
