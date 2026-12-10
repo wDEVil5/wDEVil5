@@ -19,19 +19,19 @@
 
 ---
 
-### 01 / Un poco sobre mí
+sobre mí
 
-Hola, soy Wilnes. Estudio **Ingeniería en Computación e Informática** en Chile y disfruto entender cómo se construye un producto digital de principio a fin: la interfaz, la lógica, los datos y la experiencia de quien lo usa.
+Hola, soy Wilnes. Estudio **Ingeniería en Computación e Informática** y disfruto entender cómo se construye un producto digital de principio a fin: la interfaz, la lógica, los datos y la experiencia de quien lo usa.
 
 En este perfil reúno proyectos personales y de aprendizaje. Me interesa resolver problemas con software claro y útil, seguir aprendiendo en cada etapa y compartir lo que voy construyendo.
 
-### 02 / Lo que me mueve
+Lo que me mueve
 
 | Interfaces y producto | Desarrollo full stack | Aprendizaje continuo |
 |:--|:--|:--|
 | Diseñar experiencias web comprensibles y cuidadas. | Conectar frontend, APIs, autenticación y datos. | Probar ideas, mejorar con feedback y profundizar mis bases. |
 
-### 03 / Herramientas que uso
+Algunas Herramientas que uso
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,supabase,postgres,git,github,vscode,figma" alt="JavaScript, TypeScript, React, Next.js, Tailwind CSS, Supabase, PostgreSQL, Git, GitHub, VS Code y Figma" />
@@ -39,7 +39,7 @@ En este perfil reúno proyectos personales y de aprendizaje. Me interesa resolve
 
 ---
 
-### 04 / Algunos proyectos
+Algunos proyectos
 
 <p align="center">
   <a href="https://github.com/wDEVil5/kerveno-platform">
@@ -58,7 +58,7 @@ En este perfil reúno proyectos personales y de aprendizaje. Me interesa resolve
 
 ---
 
-### 05 / Mi actividad
+Mi actividad
 
 <p align="center">
   <img height="165" src="https://github-readme-stats-wilnes.vercel.app/api?username=wDEVil5&show_icons=true&theme=dark&bg_color=0D1117&border_color=343044&title_color=A99AFF&icon_color=A99AFF&text_color=C9D1D9" alt="Estadísticas de GitHub" />
