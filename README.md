@@ -1,89 +1,74 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=gradient&customColorList=6,11,20&text=wDEVil5&fontAlign=50&fontAlignY=38&fontSize=50&desc=Full-Stack%20Developer%20en%20formación&descAlign=50&descAlignY=58&animation=fadeIn" alt="banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=175&color=gradient&customColorList=6,11,20&text=Wilnes%20Devil&fontAlign=50&fontAlignY=38&fontSize=48&desc=Ingenier%C3%ADa%20en%20Computaci%C3%B3n%20e%20Inform%C3%A1tica%20%C2%B7%20Kerveno&descAlign=50&descAlignY=60&animation=fadeIn" alt="Wilnes Devil — Ingeniería en Computación e Informática" />
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/wilnes-devil-5ab6b81a6/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=6E56CF&center=true&vCenter=true&width=700&lines=Estudiante+de+Ingenier%C3%ADa+en+Computaci%C3%B3n+e+Inform%C3%A1tica;Aspirante+a+desarrollador+Full-Stack;Construyendo+Vardelab+ahora+mismo;De+landing+pages+a+plataformas+con+backend+propio" alt="typing" />
+  <a href="https://kerveno.cl">
+    <img src="https://readme-typing-svg.demolab.com?font=Manrope&weight=500&size=18&pause=1400&color=6E56CF&center=true&vCenter=true&width=700&lines=Soluciones+digitales+para+negocios;Desarrollo+web+%C2%B7+Software+a+medida+%C2%B7+Automatizaci%C3%B3n;De+una+necesidad+real+a+una+soluci%C3%B3n+bien+hecha" alt="Soluciones digitales para negocios" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/wilnes-devil-5ab6b81a6/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://kerveno.cl"><img src="https://img.shields.io/badge/Kerveno-Visitar%20sitio-6E56CF?style=flat-square" alt="Visitar Kerveno" /></a>
+  <a href="https://www.linkedin.com/in/wilnes-devil-5ab6b81a6/"><img src="https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:wilnesdevil9@gmail.com"><img src="https://img.shields.io/badge/Email-Escr%C3%ADbeme-555555?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+---
+
+### Sobre mí
+
+Soy Wilnes, estudiante de **Ingeniería en Computación e Informática** y creador de **Kerveno**. Me estoy formando para convertir necesidades reales de negocios en soluciones digitales claras: sitios web, software a medida y automatizaciones.
+
+Me gusta participar en todo el proceso: entender el problema, pensar una experiencia sencilla y construir una solución que funcione bien. Estoy abierto a conversar con emprendedores y negocios sobre sus próximos proyectos digitales.
+
+### En qué trabajo
+
+- Desarrollo de sitios y aplicaciones web.
+- Interfaces cuidadas, accesibles y adaptables a móviles.
+- Sistemas con autenticación, roles y datos bien organizados.
+- Automatización de tareas y conexión entre herramientas.
+
+### Tecnologías
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,supabase,postgres,git,github,vscode,figma" alt="JavaScript, TypeScript, React, Next.js, Tailwind CSS, Supabase, PostgreSQL, Git, GitHub, VS Code y Figma" />
+</p>
+
+---
+
+### Proyectos seleccionados
+
+<p align="center">
+  <a href="https://github.com/wDEVil5/kerveno-platform">
+    <img width="48%" src="https://github-readme-stats-wilnes.vercel.app/api/pin/?username=wDEVil5&repo=kerveno-platform&theme=dark&bg_color=0D1117&border_color=30363D&title_color=9B85FF&icon_color=9B85FF&text_color=C9D1D9" alt="Kerveno — plataforma web" />
   </a>
-  <a href="mailto:wilnesdevil9@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="https://github.com/wDEVil5/Vardelab">
+    <img width="48%" src="https://github-readme-stats-wilnes.vercel.app/api/pin/?username=wDEVil5&repo=Vardelab&theme=dark&bg_color=0D1117&border_color=30363D&title_color=9B85FF&icon_color=9B85FF&text_color=C9D1D9" alt="Vardelab — plataforma digital" />
   </a>
-  <img src="https://img.shields.io/badge/Chile-D52B1E?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Chile" />
+  <a href="https://github.com/wDEVil5/tienda-react">
+    <img width="48%" src="https://github-readme-stats-wilnes.vercel.app/api/pin/?username=wDEVil5&repo=tienda-react&theme=dark&bg_color=0D1117&border_color=30363D&title_color=9B85FF&icon_color=9B85FF&text_color=C9D1D9" alt="Tienda React — e-commerce" />
+  </a>
+  <a href="https://github.com/wDEVil5/minimarket-landing">
+    <img width="48%" src="https://github-readme-stats-wilnes.vercel.app/api/pin/?username=wDEVil5&repo=minimarket-landing&theme=dark&bg_color=0D1117&border_color=30363D&title_color=9B85FF&icon_color=9B85FF&text_color=C9D1D9" alt="Landing page para minimarket" />
+  </a>
 </p>
 
-<br />
+---
 
-## 🧭 Sobre mí
-
-- 🎓 Estudiante de **Ingeniería en Computación e Informática**.
-- 💻 Me interesa el desarrollo en general — de landing pages a plataformas con backend propio.
-- 🔭 Ahora mismo construyendo **[Vardelab](https://github.com/wDEVil5/Vardelab)**, una plataforma que conecta estudiantes con organizaciones.
-- 🌱 Aprendiendo a diseñar sistemas más completos: auth, RLS, roles y paneles de administración, no solo el frontend.
-- 📫 Contacto: **wilnesdevil9@gmail.com** · [LinkedIn](https://www.linkedin.com/in/wilnes-devil-5ab6b81a6/)
-
-<br />
-
-## 🛠️ Stack
+### Actividad en GitHub
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,nextjs,react,supabase,postgres,tailwind,git,github,vscode,figma" alt="Stack" />
-</p>
-
-<br />
-
-## 🚀 Proyectos
-
-<table>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/wDEVil5/Vardelab">
-        <img width="100%" src="https://github-readme-stats-wilnes.vercel.app/api/pin/?username=wDEVil5&repo=Vardelab&theme=dark&bg_color=161B22&border_color=6E56CF&title_color=6E56CF&icon_color=6E56CF&text_color=c9d1d9" alt="Vardelab" />
-      </a>
-      <br />
-      <img src="https://img.shields.io/badge/En_desarrollo_activo-6E56CF?style=flat-square" alt="En desarrollo activo" />
-    </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/wDEVil5/kerveno-platform">
-        <img width="100%" src="https://github-readme-stats-wilnes.vercel.app/api/pin/?username=wDEVil5&repo=kerveno-platform&theme=dark&bg_color=161B22&border_color=6E56CF&title_color=6E56CF&icon_color=6E56CF&text_color=c9d1d9" alt="Kerveno" />
-      </a>
-      <br />
-     <img src="https://img.shields.io/badge/Proyecto_personal-6E56CF?style=flat-square" alt="Proyecto personal" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/wDEVil5/tienda-react">
-        <img width="100%" src="https://github-readme-stats-wilnes.vercel.app/api/pin/?username=wDEVil5&repo=tienda-react&theme=dark&bg_color=161B22&border_color=6E56CF&title_color=6E56CF&icon_color=6E56CF&text_color=c9d1d9" alt="Sumarket" />
-      </a>
-      <br />
-      <img src="https://img.shields.io/badge/E--commerce_full--stack-3158C9?style=flat-square" alt="E-commerce full-stack" />
-    </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/wDEVil5/minimarket-landing">
-        <img width="100%" src="https://github-readme-stats-wilnes.vercel.app/api/pin/?username=wDEVil5&repo=minimarket-landing&theme=dark&bg_color=161B22&border_color=6E56CF&title_color=6E56CF&icon_color=6E56CF&text_color=c9d1d9" alt="minimarket-landing" />
-      </a>
-      <br />
-      <img src="https://img.shields.io/badge/Proyecto_de_pr%C3%A1ctica-3ECF8E?style=flat-square" alt="Proyecto de práctica" />
-    </td>
-  </tr>
-</table>
-
-<br />
-
-## 📊 Estadísticas
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats-wilnes.vercel.app/api?username=wDEVil5&show_icons=true&theme=dark&bg_color=161B22&border_color=6E56CF&title_color=6E56CF&icon_color=6E56CF&cache_bust=2" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats-wilnes.vercel.app/api/top-langs/?username=wDEVil5&layout=compact&theme=dark&bg_color=161B22&border_color=6E56CF&title_color=6E56CF&cache_bust=2" alt="Top languages" />
+  <img height="160" src="https://github-readme-stats-wilnes.vercel.app/api?username=wDEVil5&show_icons=true&hide_title=true&theme=dark&bg_color=0D1117&border_color=30363D&icon_color=9B85FF&text_color=C9D1D9" alt="Resumen de actividad de GitHub" />
+  <img height="160" src="https://github-readme-stats-wilnes.vercel.app/api/top-langs/?username=wDEVil5&layout=compact&hide_title=true&theme=dark&bg_color=0D1117&border_color=30363D&title_color=9B85FF&text_color=C9D1D9" alt="Lenguajes más usados" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=wDEVil5&theme=dark&hide_border=true&background=0D1117&ring=6E56CF&fire=6E56CF&currStreakLabel=6E56CF" alt="GitHub streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wDEVil5/wDEVil5/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wDEVil5/wDEVil5/output/github-contribution-grid-snake.svg" />
+    <img alt="Una serpiente recorre el gráfico de contribuciones de Wilnes" src="https://raw.githubusercontent.com/wDEVil5/wDEVil5/output/github-contribution-grid-snake.svg" />
+  </picture>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&customColorList=6,11,20&section=footer" alt="footer" />
+<p align="center">
+  <sub>¿Tienes un proyecto digital en mente? <a href="https://kerveno.cl/contacto">Conversemos</a>.</sub>
+</p>
