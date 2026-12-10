@@ -10,6 +10,7 @@ on:
     paths:
       - README.md
       - .github/workflows/contribution-snake.yml
+      - .github/scripts/personalize-contribution-map.py
 
 permissions:
   contents: write
@@ -30,23 +31,8 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg?color_snake=%236E56CF&color_dots=%23ebedf0,%23e3dafd,%23c5b2fb,%239b85ff,%236e56cf
             dist/github-contribution-grid-snake-dark.svg?color_snake=%23d6caff&color_dots=%23161124,%23362658,%234b3677,%23745cba,%23b8a6ff
-      - name: Slow the animation slightly
-        run: |
-          python - <<'PY'
-          from pathlib import Path
-          import re
-
-          for svg in Path("dist").glob("github-contribution-grid-snake*.svg"):
-              source = svg.read_text()
-              slowed = re.sub(
-                  r"(animation:none linear )(\d+)ms infinite",
-                  lambda match: f"{match.group(1)}{int(int(match.group(2)) * 1.4)}ms infinite",
-                  source,
-              )
-              if source == slowed:
-                  raise SystemExit(f"Could not find animation duration in {svg}")
-              svg.write_text(slowed)
-          PY
+      - name: Keep contribution points and add roaming mascots
+        run: python .github/scripts/personalize-contribution-map.py
       - name: Publish SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
