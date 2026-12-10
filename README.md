@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=185&color=0:101828,48:302C68,100:6E56CF&text=Wilnes%20Devil&fontAlign=50&fontAlignY=38&fontSize=50&desc=Estudiante%20de%20Ingenier%C3%ADa%20en%20Computaci%C3%B3n%20e%20Inform%C3%A1tica&descAlign=50&descAlignY=61&animation=fadeIn" alt="Wilnes Devil — Ingeniería en Computación e Informática" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=185&color=0:F7F6FF,52:EEEAFE,100:DDD7FF&text=W_ILNE_S&fontAlign=50&fontAlignY=38&fontSize=50&desc=Estudiante%20de%20Ingenier%C3%ADa%20en%20Computaci%C3%B3n%20e%20Inform%C3%A1tica&descAlign=50&descAlignY=61&animation=fadeIn" alt="W_ILNE_S — Ingeniería en Computación e Informática" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1700&color=9B8CFF&center=true&vCenter=true&width=720&lines=Aprendiendo+a+construir+productos+digitales;Del+frontend+a+la+l%C3%B3gica+que+lo+mantiene;Curiosidad%2C+c%C3%B3digo+y+proyectos+reales" alt="Aprendiendo y construyendo productos digitales" />
