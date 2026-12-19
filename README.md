@@ -34,7 +34,7 @@ Lo que me mueve
 Algunas Herramientas que uso
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,supabase,postgres,git,github,vscode,figma" alt="JavaScript, TypeScript, React, Next.js, Tailwind CSS, Supabase, PostgreSQL, Git, GitHub, VS Code y Figma" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,supabase,postgres,git,github,vscode,figma,html,css,docker,python" alt="JavaScript, TypeScript, React, Next.js, Tailwind CSS, Supabase, PostgreSQL, Git, GitHub, VS Code, Figma, HTML, CSS, Docker y Python" />
 </p>
 
 ---
